@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","4793","Move to Element and click Test","chromium","2026-05-12","passed","2026-05-12","Various Mouse Actions Tests","mouseActions.spec.ts","",""
+"","5270","Radio Button Test","chromium","2026-05-12","passed","2026-05-12","Checkbox and Radio Button Tests","chkBoxRadio.spec.ts","",""
+"","4413","DoubleClickTest","chromium","2026-05-12","failed","2026-05-12","Various Mouse Actions Tests","mouseActions.spec.ts","",""
+"","4515","Scroll to Element Test","chromium","2026-05-12","passed","2026-05-12","Various Mouse Actions Tests","mouseActions.spec.ts","",""
+"","7011","Checkbox Test","chromium","2026-05-12","passed","2026-05-12","Checkbox and Radio Button Tests","chkBoxRadio.spec.ts","",""

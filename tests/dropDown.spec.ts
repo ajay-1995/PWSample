@@ -1,0 +1,31 @@
+import { test, expect } from '@playwright/test'
+
+test.describe('Dropdown Tests', () =>{
+
+    test.beforeEach(async({ page }) => {
+        await page.goto('https://testautomationpractice.blogspot.com/')
+    })
+test('single select Dropdown Test', async({ page }) => {
+    const singSel = page.locator('#country')
+    singSel.scrollIntoViewIfNeeded()
+    await singSel.selectOption({ index: 9})
+    await page.waitForTimeout(2000)
+    expect(await singSel.inputValue()).toBe('india')
+
+    //using callback and checking the options
+    await page.selectOption('#country',{ label: 'Germany'}).then((dropdownValue) => {
+        expect(dropdownValue).toEqual(['germany'])
+    })
+})
+
+test('Multi Select Dropdown Test', async({ page }) => {
+    const mulsel = page.locator('#animals')
+    mulsel.scrollIntoViewIfNeeded()
+    await mulsel.selectOption(
+        [{ label: 'Cheetah'},
+            { index: 4 },
+            { value: 'lion' }
+        ])
+        await page.waitForTimeout(2000)
+})
+})
